@@ -1,11 +1,14 @@
 {
   "name": "asyncio",
-  "version": "1.2.0-11",
+  "version": "1.3.0-1",
   "description": "C++23 coroutine network framework",
   "homepage": "https://github.com/Hackerl/asyncio",
   "dependencies": [
     "curl",
-    "libuv",
+    {
+      "name": "libuv",
+      "version>=": "1.53.0"
+    },
     "nlohmann-json",
     "openssl",
     "treehh",
@@ -19,9 +22,6 @@
     },
     "zero",
     "zlib"
-  ],
-  "default-features": [
-    "stacktrace"
   ],
   "features": {
     "c-ares": {
