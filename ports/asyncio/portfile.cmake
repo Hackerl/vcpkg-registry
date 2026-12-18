@@ -1,8 +1,8 @@
 vcpkg_from_github(
         OUT_SOURCE_PATH SOURCE_PATH
         REPO Hackerl/asyncio
-        REF 3034d2234054a2d9fbc860083feb76dc29356a0b
-        SHA512 96465d6cfab0745895098c6a443734c76911dad7b9b3d335de8e0a660696446ad19625eb821b6b98a4fa8b8a282671a7ee22c071de9b0db9cf1f42055291b5a2
+        REF d03cffbb5d083b7fb46c4c87fcdef021fddd2565
+        SHA512 d54ce7913144176a7d0f446804455ed2193280607cd557660067dac2b9abaace91b08a838377a3a7259764afb12b7c8d4fa63a04cb2f59c6dfbe40a525fdb7fd
 )
 
 vcpkg_check_features(

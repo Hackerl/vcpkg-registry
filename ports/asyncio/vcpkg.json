@@ -1,6 +1,6 @@
 {
   "name": "asyncio",
-  "version": "1.3.0-1",
+  "version": "1.3.0-2",
   "description": "C++23 coroutine network framework",
   "homepage": "https://github.com/Hackerl/asyncio",
   "dependencies": [
@@ -20,7 +20,10 @@
       "name": "vcpkg-cmake-config",
       "host": true
     },
-    "zero",
+    {
+      "name": "zero",
+      "version>=": "1.3.0-3"
+    },
     "zlib"
   ],
   "features": {
