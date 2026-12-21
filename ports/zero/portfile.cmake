@@ -1,8 +1,8 @@
 vcpkg_from_github(
         OUT_SOURCE_PATH SOURCE_PATH
         REPO Hackerl/zero
-        REF 11d59f7a0d66754d00556df7899ea1063590ec63
-        SHA512 6237fb85a8f2353b3b1fb685cb38dbba38dbdf185d194086516aea1253637d32523f913970f0f2c50a6afdc435d92a66f4e416ec6151bd337e9e6b72f0d001a7
+        REF fb873450a05b05d937455f0142aeb2c71eadf12e
+        SHA512 db8eeb4d5e50be7aea58858a50c4ad0711025b23b2a4a75ed2b50c9ca1f8d86c19c858fbe98d23a70777b3315963deacd3f9cba76655af24d7191e4ba6daae62
 )
 
 vcpkg_configure_cmake(
